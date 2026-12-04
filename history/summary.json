@@ -4,19 +4,19 @@
     "url": "https://www.datasmart.com.co/api/health/ventix",
     "icon": "https://icons.duckduckgo.com/ip3/www.datasmart.com.co.ico",
     "slug": "ventix",
-    "status": "degraded",
+    "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.86%",
-    "uptimeWeek": "99.98%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.67%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "100.00%",
     "time": 696,
-    "timeDay": 898,
-    "timeWeek": 745,
+    "timeDay": 887,
+    "timeWeek": 744,
     "timeMonth": 747,
     "timeYear": 696,
     "dailyMinutesDown": {
-      "2026-12-04": 2
+      "2026-12-04": 5
     }
   },
   {
@@ -24,19 +24,19 @@
     "url": "https://www.datasmart.com.co/api/health/axia",
     "icon": "https://icons.duckduckgo.com/ip3/www.datasmart.com.co.ico",
     "slug": "axia",
-    "status": "degraded",
+    "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.88%",
-    "uptimeWeek": "99.98%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.70%",
+    "uptimeWeek": "99.96%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "100.00%",
     "time": 338,
-    "timeDay": 498,
+    "timeDay": 495,
     "timeWeek": 358,
     "timeMonth": 355,
     "timeYear": 338,
     "dailyMinutesDown": {
-      "2026-12-04": 2
+      "2026-12-04": 4
     }
   },
   {
@@ -44,19 +44,19 @@
     "url": "https://www.datasmart.com.co/api/health/dschat",
     "icon": "https://icons.duckduckgo.com/ip3/www.datasmart.com.co.ico",
     "slug": "data-smart-chat",
-    "status": "down",
+    "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.89%",
-    "uptimeWeek": "99.98%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.72%",
+    "uptimeWeek": "99.96%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "100.00%",
     "time": 302,
-    "timeDay": 338,
-    "timeWeek": 307,
+    "timeDay": 341,
+    "timeWeek": 308,
     "timeMonth": 318,
     "timeYear": 302,
     "dailyMinutesDown": {
-      "2026-12-04": 2
+      "2026-12-04": 4
     }
   },
   {
@@ -82,19 +82,19 @@
     "url": "https://www.datasmart.com.co/api/health/mindix",
     "icon": "https://icons.duckduckgo.com/ip3/www.datasmart.com.co.ico",
     "slug": "mindix",
-    "status": "degraded",
+    "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.92%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.76%",
+    "uptimeWeek": "99.97%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "100.00%",
     "time": 272,
-    "timeDay": 392,
-    "timeWeek": 286,
+    "timeDay": 395,
+    "timeWeek": 287,
     "timeMonth": 282,
     "timeYear": 272,
     "dailyMinutesDown": {
-      "2026-12-04": 1
+      "2026-12-04": 3
     }
   },
   {
@@ -102,19 +102,19 @@
     "url": "https://www.datasmart.com.co/api/health/bridge",
     "icon": "https://icons.duckduckgo.com/ip3/www.datasmart.com.co.ico",
     "slug": "bridge",
-    "status": "degraded",
+    "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.93%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.79%",
+    "uptimeWeek": "99.97%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "100.00%",
     "time": 266,
-    "timeDay": 409,
+    "timeDay": 404,
     "timeWeek": 279,
     "timeMonth": 275,
     "timeYear": 266,
     "dailyMinutesDown": {
-      "2026-12-04": 1
+      "2026-12-04": 3
     }
   }
 ]
