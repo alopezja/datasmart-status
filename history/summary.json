@@ -6,18 +6,16 @@
     "slug": "ventix",
     "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.67%",
-    "uptimeWeek": "99.95%",
-    "uptimeMonth": "99.99%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 696,
-    "timeDay": 887,
-    "timeWeek": 744,
-    "timeMonth": 747,
+    "timeDay": 820,
+    "timeWeek": 734,
+    "timeMonth": 744,
     "timeYear": 696,
-    "dailyMinutesDown": {
-      "2026-12-04": 5
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "Axia",
@@ -26,18 +24,16 @@
     "slug": "axia",
     "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.70%",
-    "uptimeWeek": "99.96%",
-    "uptimeMonth": "99.99%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 338,
-    "timeDay": 495,
-    "timeWeek": 358,
-    "timeMonth": 355,
+    "timeDay": 482,
+    "timeWeek": 354,
+    "timeMonth": 352,
     "timeYear": 338,
-    "dailyMinutesDown": {
-      "2026-12-04": 4
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "DataSmart Chat",
@@ -46,18 +42,16 @@
     "slug": "data-smart-chat",
     "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.72%",
-    "uptimeWeek": "99.96%",
-    "uptimeMonth": "99.99%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 302,
-    "timeDay": 341,
-    "timeWeek": 308,
-    "timeMonth": 318,
+    "timeDay": 301,
+    "timeWeek": 300,
+    "timeMonth": 316,
     "timeYear": 302,
-    "dailyMinutesDown": {
-      "2026-12-04": 4
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "Servix",
@@ -71,9 +65,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 308,
-    "timeDay": 336,
-    "timeWeek": 326,
-    "timeMonth": 316,
+    "timeDay": 289,
+    "timeWeek": 320,
+    "timeMonth": 313,
     "timeYear": 308,
     "dailyMinutesDown": {}
   },
@@ -84,18 +78,16 @@
     "slug": "mindix",
     "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.76%",
-    "uptimeWeek": "99.97%",
-    "uptimeMonth": "99.99%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 272,
-    "timeDay": 395,
-    "timeWeek": 287,
-    "timeMonth": 282,
+    "timeDay": 370,
+    "timeWeek": 285,
+    "timeMonth": 280,
     "timeYear": 272,
-    "dailyMinutesDown": {
-      "2026-12-04": 3
-    }
+    "dailyMinutesDown": {}
   },
   {
     "name": "Bridge",
@@ -104,17 +96,15 @@
     "slug": "bridge",
     "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.79%",
-    "uptimeWeek": "99.97%",
-    "uptimeMonth": "99.99%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 266,
-    "timeDay": 404,
-    "timeWeek": 279,
-    "timeMonth": 275,
+    "timeDay": 358,
+    "timeWeek": 275,
+    "timeMonth": 274,
     "timeYear": 266,
-    "dailyMinutesDown": {
-      "2026-12-04": 3
-    }
+    "dailyMinutesDown": {}
   }
 ]
